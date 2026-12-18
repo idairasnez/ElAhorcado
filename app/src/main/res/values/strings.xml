@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">El Ahorcado</string>
+
+    <!-- Categorías (Category.kt) -->
+    <string name="category_animals">Animales</string>
+    <string name="category_computers">Informática</string>
+    <string name="category_sports">Deportes</string>
+
+    <!-- Dificultades (Difficulty.kt) -->
+    <string name="difficulty_easy">Fácil</string>
+    <string name="difficulty_normal">Normal</string>
+    <string name="difficulty_hard">Difícil</string>
+
+    <!-- Títulos de pantalla y barra inferior (AhorcadoScreen.kt, AppNavHost.kt) -->
+    <string name="title_home">El Ahorcado</string>
+    <string name="title_game">Partida</string>
+    <string name="title_result">Resultado</string>
+    <string name="title_settings">Ajustes</string>
+    <string name="nav_play">Jugar</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Abandonar partida (AlertDialog) -->
+    <string name="abandon">Abandonar</string>
+    <string name="abandon_title">¿Abandonar la partida?</string>
+    <string name="abandon_text">Perderás el progreso de esta partida y volverás a Inicio.</string>
+    <string name="abandon_confirm">Abandonar</string>
+    <string name="abandon_cancel">Seguir jugando</string>
+
+    <!-- Pantalla Inicio (HomeScreen.kt) -->
+    <string name="home_welcome">¡Bienvenido/a al Ahorcado!</string>
+    <string name="player_name">Nombre del jugador</string>
+    <string name="name_error">Escribe tu nombre para empezar</string>
+    <string name="choose_category">Categoría</string>
+    <string name="choose_difficulty">Dificultad</string>
+    <string name="difficulty_option">%1$s (%2$d intentos)</string>
+    <string name="start_game">Jugar</string>
+
+    <!-- Pantalla Juego (GameScreen.kt) -->
+    <string name="player_label">Jugador: %1$s</string>
+    <string name="category_label">Categoría: %1$s</string>
+    <string name="difficulty_label">Dificultad: %1$s</string>
+    <string name="word_count">Palabra %1$d/%2$d</string>
+    <string name="score">Puntos: %1$d</string>
+    <string name="attempts_left">Intentos restantes: %1$d/%2$d</string>
+    <string name="hangman_description">Dibujo del ahorcado con %1$d fallos</string>
+    <string name="enter_letter">Escribe una letra</string>
+    <string name="letter_repeated">Ya has probado esa letra</string>
+    <string name="try_letter">Probar</string>
+    <string name="used_letters">Letras usadas: %1$s</string>
+    <string name="hint_button">Pista (cuesta 1 intento)</string>
+    <string name="word_guessed">¡Has acertado!</string>
+    <string name="word_lost">Has perdido. La palabra era: %1$s</string>
+    <string name="next_word">Siguiente palabra</string>
+    <string name="see_result">Ver resultado</string>
+
+    <!-- Pantalla Resultado (ResultScreen.kt) -->
+    <string name="final_score">%1$s, tu puntuación es %2$d</string>
+    <string name="played_words">Palabras jugadas</string>
+    <string name="word_status_guessed">Acertada</string>
+    <string name="word_status_lost">Fallada</string>
+    <string name="share">Compartir</string>
+    <string name="play_again">Volver a jugar</string>
+    <string name="share_subject">Mi puntuación en El Ahorcado</string>
+    <string name="share_text">%1$s ha conseguido %2$d puntos en El Ahorcado.</string>
+    <string name="share_chooser">Compartir resultado</string>
+
+    <!-- Pantalla Ajustes (SettingsScreen.kt) -->
+    <string name="setting_dark_theme">Tema oscuro</string>
+    <string name="setting_words_per_game">Palabras por partida</string>
+    <string name="setting_hints">Permitir pistas</string>
+    <string name="setting_show_category">Mostrar la categoría durante la partida</string>
+</resources>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ahorcado, imagen 6 de 8 (fallos). Dibujo vectorial: se usa igual que un PNG con painterResource(R.drawable.hangman_6) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:pathData="M20,190 L120,190"
+        android:strokeWidth="6"
+        android:strokeColor="#FF8D6E63"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M50,190 L50,20"
+        android:strokeWidth="6"
+        android:strokeColor="#FF8D6E63"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M50,20 L140,20"
+        android:strokeWidth="6"
+        android:strokeColor="#FF8D6E63"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M50,50 L80,20"
+        android:strokeWidth="6"
+        android:strokeColor="#FF8D6E63"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M140,20 L140,45"
+        android:strokeWidth="6"
+        android:strokeColor="#FF8D6E63"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M140,45 a17,17 0 1,1 0,34 a17,17 0 1,1 0,-34"
+        android:strokeWidth="5"
+        android:strokeColor="#FFE53935"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M140,79 L140,130"
+        android:strokeWidth="5"
+        android:strokeColor="#FFE53935"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M140,92 L115,115"
+        android:strokeWidth="5"
+        android:strokeColor="#FFE53935"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M140,92 L165,115"
+        android:strokeWidth="5"
+        android:strokeColor="#FFE53935"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M140,130 L118,165"
+        android:strokeWidth="5"
+        android:strokeColor="#FFE53935"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+</vector>
